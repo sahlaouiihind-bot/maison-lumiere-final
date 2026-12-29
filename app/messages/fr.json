@@ -1,0 +1,32 @@
+{
+  "Navigation": {
+    "home": "Accueil",
+    "clinic": "La clinique",
+    "treatments": "Nos soins",
+    "contact": "Contact",
+    "booking": "Prendre rendez-vous"
+  },
+  "Hero": {
+    "eyebrow": "THE ART OF NATURAL BEAUTY",
+    "title": "Reveal your natural elegance.",
+    "description": "L'excellence esthétique, la subtilité du geste et l'art de révéler votre beauté naturelle.",
+    "button": "Découvrir nos soins",
+    "philosophy": "Notre philosophie"
+  },
+  "Clinic": {
+    "eyebrow": "A DIFFERENT APPROACH",
+    "title": "Beauty, elevated to an art form.",
+    "description": "Nous croyons en une beauté qui vous ressemble. Des soins personnalisés, une approche délicate et une attention portée à chaque détail."
+  },
+  "Treatments": {
+    "eyebrow": "OUR EXPERTISE",
+    "title": "Our signature treatments.",
+    "button": "Tous nos soins"
+  },
+  "Contact": {
+    "eyebrow": "YOUR BEAUTY JOURNEY STARTS HERE",
+    "title": "Discover the art of you.",
+    "description": "Découvrez une nouvelle approche de la beauté et du bien-être.",
+    "button": "Contactez-nous"
+  }
+}
